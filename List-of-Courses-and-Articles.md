@@ -1,0 +1,45 @@
+Below, is a list of courses, in my personal opinion, is a must have. It's still in analysis stage so it might be missing other relevant ones. Any input is appreciated. 
+
+# 1. Basic Courses/Articles
+
+## 1.1. Coding/naming conventions
+
+https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/inside-a-program/coding-conventions
+
+## 1.2. Guidelines dealing with collections
+
+https://docs.microsoft.com/en-us/dotnet/standard/design-guidelines/guidelines-for-collections
+
+# 2. Code Design
+
+## 2.1. Inversion of Control
+
+https://app.pluralsight.com/library/courses/inversion-of-control/table-of-contents
+
+## 2.2. Domain-Driven Design Fundamentals
+
+https://app.pluralsight.com/library/courses/domain-driven-design-fundamentals/table-of-contents
+
+## 2.3.	Practical IoC With ASP.NET MVC 4 (bonus)
+
+https://app.pluralsight.com/library/courses/ioc-aspdotnet-mvc4/table-of-contents
+
+# 3. Unit Tests
+
+## 3.1. Basic Unit Testing
+
+https://app.pluralsight.com/library/courses/basic-unit-testing-csharp-developers/table-of-contents
+
+## 3.2. Pragmatic Unit Testing
+
+https://app.pluralsight.com/library/courses/pragmatic-unit-testing/table-of-contents
+
+# 4. Data Base Design
+
+## 4.1. Design Database Structure
+
+https://app.pluralsight.com/library/courses/design-database-structure-sql-server-2014-70-465/table-of-contents
+
+## 4.2.	Database Delivery Best Practices
+
+https://app.pluralsight.com/library/courses/database-delivery-best-practices/table-of-contents
