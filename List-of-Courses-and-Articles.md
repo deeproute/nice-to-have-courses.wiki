@@ -20,7 +20,11 @@ https://app.pluralsight.com/library/courses/inversion-of-control/table-of-conten
 
 https://app.pluralsight.com/library/courses/domain-driven-design-fundamentals/table-of-contents
 
-## 2.3.	Practical IoC With ASP.NET MVC 4 (bonus)
+## 2.3. Domain-Driven Design in practice
+
+https://app.pluralsight.com/library/courses/domain-driven-design-in-practice/table-of-contents
+
+## 2.4.	Practical IoC With ASP.NET MVC 4 (bonus)
 
 https://app.pluralsight.com/library/courses/ioc-aspdotnet-mvc4/table-of-contents
 
@@ -43,3 +47,9 @@ https://app.pluralsight.com/library/courses/design-database-structure-sql-server
 ## 4.2.	Database Delivery Best Practices
 
 https://app.pluralsight.com/library/courses/database-delivery-best-practices/table-of-contents
+
+## 5. Async Programming
+
+# 5.1. Asynchronous Programming
+
+https://app.pluralsight.com/library/courses/rethinking-asynchronous-programming/table-of-contents
