@@ -1,5 +1,7 @@
 Below, is a list of courses, in my personal opinion, is a must have. It's still in analysis stage so it might be missing other relevant ones. Any input is appreciated. 
 
+The courses from PluralSight are included in the MSDN Subscription.
+
 # 1. Basic Courses/Articles
 
 ## 1.1. Coding/naming conventions
