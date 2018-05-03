@@ -48,8 +48,8 @@ https://app.pluralsight.com/library/courses/design-database-structure-sql-server
 
 https://app.pluralsight.com/library/courses/database-delivery-best-practices/table-of-contents
 
-## 5. Async Programming
+# 5. Async Programming
 
-# 5.1. Asynchronous Programming
+## 5.1. Asynchronous Programming
 
 https://app.pluralsight.com/library/courses/rethinking-asynchronous-programming/table-of-contents
