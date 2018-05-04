@@ -61,16 +61,23 @@ https://app.pluralsight.com/library/courses/rethinking-asynchronous-programming/
 ## 6.1 Excel Manipulation API
 
 Nuget: https://www.nuget.org/packages/EPPlus/
+
 Github: https://github.com/JanKallman/EPPlus
 
 ## 6.2 SimpleInjector - IoC Container (API that helps handling Inversion of Control Configurations)
 
 Nuget: https://www.nuget.org/packages/SimpleInjector/
+
 Github: https://github.com/simpleinjector/SimpleInjector
+
 Tutorials: http://simpleinjector.readthedocs.io/en/latest/
+
 
 ## 6.3 Automapper - Mapping Objects to other Objects
 
 Nuget: https://www.nuget.org/packages/AutoMapper
+
 Github: https://github.com/AutoMapper/AutoMapper
+
 Tutorials: http://automapper.readthedocs.io/en/latest/
+
