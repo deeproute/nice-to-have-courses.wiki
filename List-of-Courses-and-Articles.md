@@ -63,7 +63,7 @@ https://app.pluralsight.com/library/courses/rethinking-asynchronous-programming/
 Nuget: https://www.nuget.org/packages/EPPlus/
 Github: https://github.com/JanKallman/EPPlus
 
-## 6.2 SimpleInjector - IoC Container (API that helps handing Inversion of Control Configurations)
+## 6.2 SimpleInjector - IoC Container (API that helps handling Inversion of Control Configurations)
 
 Nuget: https://www.nuget.org/packages/SimpleInjector/
 Github: https://github.com/simpleinjector/SimpleInjector
