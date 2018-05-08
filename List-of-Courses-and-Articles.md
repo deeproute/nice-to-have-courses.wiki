@@ -62,7 +62,7 @@ https://app.pluralsight.com/library/courses/rethinking-asynchronous-programming/
 
 Download: https://git-scm.com/download/win
 
-## 6.2 Bitbucket - Remote Version Control
+## 6.2 Bitbucket - Remote Repository for Git
 
 Site: https://bitbucket.org
 
