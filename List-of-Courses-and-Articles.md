@@ -56,27 +56,29 @@ https://app.pluralsight.com/library/courses/database-delivery-best-practices/tab
 
 https://app.pluralsight.com/library/courses/rethinking-asynchronous-programming/table-of-contents
 
-# 6. Other Important Tools
+# 6. Version Control
 
-## 6.1 Cmdr - A better windows console emulator
-
-Download: http://cmder.net/
-
-## 6.2 Git - Version Control
+## 6.1 Git - Version Control
 
 Download: https://git-scm.com/download/win
 
-## 6.3 Bitbucket - Remote Version Control
+## 6.2 Bitbucket - Remote Version Control
 
 Site: https://bitbucket.org
 
-## 6.4 Excel Manipulation API
+# 7. Other Important Tools
+
+## 7.1 Cmdr - A better windows console emulator
+
+Download: http://cmder.net/
+
+## 7.2 Excel Manipulation API
 
 Nuget: https://www.nuget.org/packages/EPPlus/
 
 Github: https://github.com/JanKallman/EPPlus
 
-## 6.5 SimpleInjector - IoC Container (API that helps handling Inversion of Control Configurations)
+## 7.3 SimpleInjector - IoC Container (API that helps handling Inversion of Control Configurations)
 
 Nuget: https://www.nuget.org/packages/SimpleInjector/
 
@@ -84,7 +86,7 @@ Github: https://github.com/simpleinjector/SimpleInjector
 
 Tutorials: http://simpleinjector.readthedocs.io/en/latest/
 
-## 6.6 Automapper - Mapping Objects to other Objects
+## 7.4 Automapper - Mapping Objects to other Objects
 
 Nuget: https://www.nuget.org/packages/AutoMapper
 
