@@ -57,6 +57,7 @@ https://app.pluralsight.com/library/courses/database-delivery-best-practices/tab
 ## 5.1. Asynchronous Programming
 
 Mistake, this is for javascript
+
 https://app.pluralsight.com/library/courses/rethinking-asynchronous-programming/table-of-contents---
 
 </strike>
