@@ -50,11 +50,16 @@ https://app.pluralsight.com/library/courses/design-database-structure-sql-server
 
 https://app.pluralsight.com/library/courses/database-delivery-best-practices/table-of-contents
 
+<strike>
+
 # 5. Async Programming
 
 ## 5.1. Asynchronous Programming
 
-https://app.pluralsight.com/library/courses/rethinking-asynchronous-programming/table-of-contents
+Mistake, this is for javascript
+https://app.pluralsight.com/library/courses/rethinking-asynchronous-programming/table-of-contents---
+
+</strike>
 
 # 6. Version Control
 
