@@ -66,11 +66,16 @@ Download: https://git-scm.com/download/win
 
 Site: https://bitbucket.org
 
-# 7. Other Important Tools
+# 7. APIs
 
-## 7.1 Cmdr - A better windows console emulator
+## 7.1 Dapper - Object Relational Mapping (ORM)
 
-Download: http://cmder.net/
+Developed by StackOverflow.
+
+Nuget: https://www.nuget.org/packages/Dapper/
+
+Github: https://github.com/StackExchange/Dapper
+
 
 ## 7.2 Excel Manipulation API
 
@@ -85,6 +90,18 @@ Nuget: https://www.nuget.org/packages/SimpleInjector/
 Github: https://github.com/simpleinjector/SimpleInjector
 
 Tutorials: http://simpleinjector.readthedocs.io/en/latest/
+
+# 8. Other Important Tools
+
+## 7.1 Cmdr - A better windows console emulator
+
+Download: http://cmder.net/
+
+## 7.2 Greenshot - Print Screens
+
+Download: http://getgreenshot.org/
+
+
 
 ## 7.4 Automapper - Mapping Objects to other Objects
 
