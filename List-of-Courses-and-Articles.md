@@ -2,7 +2,7 @@ Below, is a list of courses, in my personal opinion, is a must have. It's still 
 
 The courses from PluralSight are included in the MSDN Subscription.
 
-# 1. Basic Courses/Articles
+# 1. Coding Standards for C#
 
 ## 1.1. Coding/naming conventions
 
