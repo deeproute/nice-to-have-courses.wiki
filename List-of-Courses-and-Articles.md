@@ -77,7 +77,7 @@ Nuget: https://www.nuget.org/packages/Dapper/
 Github: https://github.com/StackExchange/Dapper
 
 
-## 7.2 Excel Manipulation API
+## 7.2 EPPlus - Excel Manipulation API
 
 Nuget: https://www.nuget.org/packages/EPPlus/
 
