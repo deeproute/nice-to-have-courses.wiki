@@ -91,18 +91,6 @@ Github: https://github.com/simpleinjector/SimpleInjector
 
 Tutorials: http://simpleinjector.readthedocs.io/en/latest/
 
-# 8. Other Important Tools
-
-## 7.1 Cmdr - A better windows console emulator
-
-Download: http://cmder.net/
-
-## 7.2 Greenshot - Print Screens
-
-Download: http://getgreenshot.org/
-
-
-
 ## 7.4 Automapper - Mapping Objects to other Objects
 
 Nuget: https://www.nuget.org/packages/AutoMapper
@@ -111,3 +99,12 @@ Github: https://github.com/AutoMapper/AutoMapper
 
 Tutorials: http://automapper.readthedocs.io/en/latest/
 
+# 8. Other Important Tools
+
+## 8.1 Cmdr - A better windows console emulator
+
+Download: http://cmder.net/
+
+## 8.2 Greenshot - Print Screens
+
+Download: http://getgreenshot.org/
