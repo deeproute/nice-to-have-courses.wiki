@@ -50,17 +50,19 @@ https://app.pluralsight.com/library/courses/design-database-structure-sql-server
 
 https://app.pluralsight.com/library/courses/database-delivery-best-practices/table-of-contents
 
-<strike>
-
 # 5. Async Programming
 
-## 5.1. Asynchronous Programming
+## 5.1. Introduction to Async and Parallel Programming in .NET 4
 
-Mistake, this is for javascript
+https://app.pluralsight.com/library/courses/intro-async-parallel-dotnet4/table-of-contents
 
-https://app.pluralsight.com/library/courses/rethinking-asynchronous-programming/table-of-contents---
+## 5.2. Async and Parallel Programming: Application Design (Previous course required)
 
-</strike>
+https://app.pluralsight.com/library/courses/async-parallel-app-design/table-of-contents
+
+## 5.3. Asynchronous C# 5.0
+
+https://app.pluralsight.com/library/courses/skeet-async/table-of-contents
 
 # 6. Version Control
 
